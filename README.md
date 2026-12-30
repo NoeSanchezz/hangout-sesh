@@ -35,10 +35,7 @@ The secret key belongs only in `.env.local` and the web host's settings. Never c
 
 ## Put changes online
 
-```sh
-npm test
-npx vercel@latest deploy --prod
-```
+Run `npm test`, then push to `main`. Vercel builds it and updates the live site. If the build fails, the site stays on the last working version.
 
 To try it on a phone, connect it to the same Wi-Fi and open `http://<this computer's IP>:3000`. Start the group from that address too, so its invite links work on other phones.
 
